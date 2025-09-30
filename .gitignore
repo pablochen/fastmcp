@@ -196,3 +196,6 @@ $RECYCLE.BIN/
 
 # Linux
 *~
+
+# HLI specific files
+HLI_AI_DEV_TOOL/
